@@ -1,0 +1,569 @@
+*{
+
+margin: 0;
+padding: 0;
+}
+body{
+background-color: black !important;
+
+
+}
+
+
+#saltlogo{
+height: 50px;
+
+}
+
+
+
+
+
+ul{
+display: flex;
+height: 100px;
+justify-content: space-around;
+align-items: center;
+
+color: white !important;
+background-color: rgb(27, 26, 26);
+width: 100%;
+list-style: none;
+gap: 40px;
+}
+
+.headindcontent{
+color: white;
+text-align: center;
+
+}
+#btns{
+background-color: black;
+color: white;
+width: 140px;
+border: 1px groove white;
+height: 40px;
+
+border-radius: 20px;
+margin-top: 30px;
+}
+
+
+.main{
+    background-color: rgb(51, 49, 49);
+height: 1400px;
+width: 100%;
+
+}
+
+.first{
+display: flex;
+
+
+}
+
+#imageislamabad{
+object-fit: contain;
+margin-top: 70px;
+
+}
+.islamabad{
+width: 100%;
+text-align: center;
+margin-top: 70px;
+}
+
+#islamabd{
+color: red;
+letter-spacing: 10px;
+
+}
+.second{
+
+    display: flex;
+}
+.bahawalpur{
+margin-top: 100px;
+width: 100%;
+
+}
+#gujarimg{
+width: 500px;
+margin-top: 20px;
+
+
+}
+.eigth{
+display: flex;
+
+}
+#button{
+background-color: green;
+color: white;
+height: 50px;
+width: 150px;
+border-radius: 20px;
+border: 1px groove green;
+}
+
+#button:hover{
+background-color:  rgb(61, 55, 55);
+transition: 1ms;
+}
+.textgujar{
+text-align: center;
+
+padding: 30px;
+margin-top: 20px;
+}
+
+
+.faislabad{
+    text-align: center;
+ margin-top: 100px;
+
+width: 100%;
+
+}
+.third{
+display: flex;
+
+}
+.imagebahawalpur{
+margin-top: 100px;
+width: 100%;
+
+}
+
+
+.btn4{
+        background-color:rgb(39, 38, 38) ;
+color: white;
+width: 150px;
+height: 50px;
+gap: 20px;
+border: 1px groove white;
+border-radius: 10px;
+}
+
+
+.main2{
+background-color:rgb(39, 38, 38) ;
+height: 1200px;
+width: 100%;
+}
+
+.forwhitecolor{
+color: white;
+
+}
+
+
+.fourth{
+    text-align: center;
+gap: 30px;
+display: flex;
+
+}
+.main3{
+
+background-color:rgb(39, 38, 38) ;
+height: 500px;
+width: 100%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.imgbah{
+width:370px ;
+
+}
+
+.fifth{
+display: flex;
+gap: 30px;
+text-align:center ;
+margin-top: 50px;
+}
+.sixth{
+display: flex;
+justify-content: space-around;
+text-align: center;
+margin-top: 50px;
+}
+
+.imgsahiwal{
+width: 350px;
+
+}
+.seventh{
+text-align: center;
+margin-top: 50px;
+}
+
+.imgburewala{
+width: 330px;
+
+}
+
+.ninth{
+
+text-align: center;
+
+
+}
+
+.redopen{
+background-color: white;
+color: black;
+height: 250px;
+width: 350px;
+}
+
+.big{
+display: flex;
+justify-content: space-around;
+}
+
+.location{
+height: 50px;
+width: 50px;
+
+margin-left: 130px;
+margin-top: 20px;
+}
+
+
+.opening{
+
+color:red ;
+letter-spacing: 10px;
+text-align: center;
+}
+
+
+.thora{
+text-align: center;
+
+}
+
+.footer{
+background-color: rgb(29, 28, 28);
+color: white;
+height: 700px;
+padding: 50px;
+width: 100%;
+}
+.para1{
+
+width: 30%;
+
+height: 350px;
+text-align: justify;
+}
+
+#imagefooter{
+margin-top: 100px;
+
+}
+.footer{
+
+    display: flex;
+}
+.sitelink{
+margin-left: 50px;
+
+margin-top: 100px;
+}
+
+.contactus{
+
+margin-top: 100px;
+margin-left: 50px;
+
+}
+
+.followus{
+
+margin-top: 100px;
+margin-left: 50px;
+padding: 10px;
+}
+
+    
+
+#logo1{
+height: 30px;
+gap: 20px;
+border-radius: 100px;
+width: 30px;
+}
+
+
+.logos{
+    margin-left: 10px;
+gap: 10px;
+   display: flex; 
+}
+
+
+@media only screen and (max-width:768px){
+
+
+.second{
+
+    flex-direction: column-reverse;
+
+}
+.sixth{
+
+
+display: flex;
+text-align: center;
+flex-direction: column;
+
+}
+
+
+.imgsahiwal{
+width: 100%;
+margin-top: 50px;
+
+}
+.big{
+display: flex;
+flex-direction: column;
+width: 100%;
+}
+
+
+
+.imgburewala{
+
+width: 100%;
+}
+
+
+
+
+
+
+.main2{
+background-color:rgb(39, 38, 38) ;
+height:auto;
+width: 100%;
+}
+.scdcardsimd{
+width: 100%;
+
+}
+.fourth{
+    text-align: center;
+gap: 30px;
+display: flex;
+flex-direction: column;
+}
+
+ul{
+
+
+
+flex-direction: column;
+height: auto;
+color: white !important;
+
+list-style: none;
+margin-bottom: 20px;
+
+}
+
+.first{
+display: flex;
+flex-direction: column;
+
+}
+
+.nav{
+width: 100%;
+
+
+}
+
+.location{
+height: 50px;
+width: 50px;
+text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+.eigth{
+display: flex;
+flex-direction: column;
+
+}
+
+#gujarimg{
+width:100%;
+height: auto;
+
+
+}
+.footer{
+flex-direction: column;
+height: auto;
+
+}
+
+.main3{
+
+background-color:rgb(39, 38, 38) ;
+height:auto;
+width: 100%;
+
+}
+
+.contactus{
+flex-direction: column;
+width: 100%;
+height: auto;
+
+}
+
+#imageislamabad{
+
+height: auto;
+width: 100%;
+
+}
+.islamabad{
+
+text-align: center;
+}
+
+
+.faislabad{
+    text-align: center;
+
+}
+
+
+
+
+#bahawalpur{
+
+width: 100%;
+
+}
+
+
+
+.main{
+    background-color: rgb(39, 38, 38);
+
+
+}
+
+
+
+
+.main{
+    background-color: rgb(39, 38, 38);
+height: auto;
+width: 100%;
+
+}
+
+
+.third{
+display: flex;
+flex-direction: column;
+}
+
+.bahawalpur{
+
+width: 100%;
+
+}
+
+.fifth{
+display: flex;
+
+flex-direction: column;
+
+}
+
+
+
+
+.imgbah{
+
+    width: 100%;
+}
+
+.redopen{
+background-color: white;
+color: black;
+
+width: 100%;
+padding: 50px;
+
+}
+.para1{
+text-align: center;
+width: 100%;
+height: auto;
+}
+.contactus{
+
+    
+width: 100%;
+
+}
+.sitelink{
+
+width: 100%;
+
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
